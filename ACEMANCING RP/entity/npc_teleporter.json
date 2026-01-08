@@ -1,0 +1,16 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "custom:npc_teleporter",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/villager/villager" }, 
+      "geometry": { "default": "geometry.villager" },
+      "render_controllers": [ "controller.render.custom_npc" ], 
+      "spawn_egg": {
+        "base_color": "#5e7c16",
+        "overlay_color": "#000000"
+      }
+    }
+  }
+}

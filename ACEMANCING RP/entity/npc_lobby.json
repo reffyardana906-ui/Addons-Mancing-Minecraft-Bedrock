@@ -1,0 +1,14 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "custom:npc_lobby",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { 
+        "default": "textures/entity/npc_lobby_skin" 
+      },
+      "geometry": { "default": "geometry.humanoid" },
+      "render_controllers": [ "controller.render.default" ]
+    }
+  }
+}

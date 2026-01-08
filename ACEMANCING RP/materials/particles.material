@@ -1,0 +1,16 @@
+// @buildsys IMPORTED: DO NOT EDIT! 
+{
+    "materials": {
+        "version": "1.0.0",
+        "mnp_ci_particles_alpha_two_sided:particles_base": {
+			"+defines": [
+				"ALPHA_TEST",
+                "ENABLE_FOG"
+			],
+			"+states": [
+				"DisableCulling",
+				"DisableDepthWrite"
+			]
+		}
+	}
+}

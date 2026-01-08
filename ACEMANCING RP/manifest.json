@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Fishing System RP",
+    "description": "Textures for Fishing System",
+    "uuid": "11111111-2222-3333-4444-555555555555",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 80]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "99999999-8888-7777-6666-555555555555",
+      "version": [1, 0, 0]
+    }
+  ]
+}

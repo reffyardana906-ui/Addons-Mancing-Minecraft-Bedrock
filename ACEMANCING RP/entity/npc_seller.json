@@ -1,0 +1,16 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "custom:npc_seller",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/villager/villager" },
+      "geometry": { "default": "geometry.villager" },
+      "render_controllers": [ "controller.render.custom_npc" ],
+      "spawn_egg": {
+        "base_color": "#008000", 
+        "overlay_color": "#FF0000"
+      }
+    }
+  }
+}

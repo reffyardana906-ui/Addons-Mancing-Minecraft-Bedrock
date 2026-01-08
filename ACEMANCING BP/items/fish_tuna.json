@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "custom:fish_tuna",
+      "category": "nature"
+    },
+    "components": {
+      "minecraft:icon": "fish_tuna",
+      "minecraft:display_name": { "value": "Tuna" },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

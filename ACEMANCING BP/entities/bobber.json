@@ -1,0 +1,31 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "custom:fishing_bobber",
+      "is_summonable": true,
+      "is_spawnable": false
+    },
+    "components": {
+      "minecraft:collision_box": { "width": 0.4, "height": 0.4 },
+      "minecraft:physics": { "has_gravity": true, "has_collision": true },
+      "minecraft:pushable": { "is_pushable": false },
+      "minecraft:buoyant": {
+        "base_buoyancy": 1.0,
+        "apply_gravity": true,
+        "liquid_blocks": [ "minecraft:water", "minecraft:flowing_water" ]
+      },
+      "minecraft:leashable": {
+        "soft_distance": 30.0,
+        "hard_distance": 50.0,
+        "max_distance": 50.0
+      },
+      "minecraft:damage_sensor": {
+        "triggers": {
+          "cause": "all",
+          "deals_damage": false
+        }
+      }
+    }
+  }
+}
